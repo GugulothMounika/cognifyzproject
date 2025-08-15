@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cognifyz Technologies</title>
+  <link rel="stylesheet" href="Level_1.css" />
+ 
+  </head>
+
+<body id="body">
+  <header>
+    <div class="nav">
+      <img
+        src="https://cognifyz.com/wp-content/uploads/2023/11/cognifyz-1.png"
+        width="200"
+        height="225"
+        alt="Cognifyz Logo"
+      />
+    </div>
+    <nav class="home">
+      <a href="Level_1.html">Home</a>
+      <a href="Level_2.html">About Us</a>
+      <a href="Level_3.html">User</a>
+      <a href="Level_4.html">Contact Us</a>
+  </nav>
+  </header>
+
+  <main class="middlecontainer">
+    <div class="container">
+      <img
+        src="https://cognifyz.com/wp-content/uploads/2023/11/cognifyz-1.png"
+        width="225"
+        height="100"
+        alt="Cognifyz Banner"
+      />
+      <h1 id="h">Cognifyz Technologies FRONT-END DEVELOPMENT Internship Task</h1>
+      <img
+        id="image"
+        src="https://internguru.com/wp-content/uploads/2024/12/Front-End-Developer-Internship-1.jpg"
+        width="600"
+        height="300"
+      />
+      <p id="p1">
+        Cognifyz Technologies is a technology company that provides software
+        solutions for businesses. The company offers a range of products and
+        services, including artificial intelligence (AI), machine learning (ML),
+        and data analytics tools. One of the main offerings of Cognifyz
+        Technologies is their AI-powered chatbot platform, which can be
+        integrated with various communication channels such as websites, social
+        media, and messaging apps. The chatbot platform allows businesses to
+        automate their customer support and engagement, reduce response time,
+        and improve customer satisfaction.
+        
+      </p>
+
+      <button onclick="createButton()">Apply</button>
+      <div id="output"></div>
+    </div>
+
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="media.html">AboutUs</a>
+      <a href="#">Internship</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="social-icons">
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" /></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" /></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="LinkedIn" /></a>
+    </div>
+    <p class="p1">&copy; 2025 Cognifyz Technologies. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function createButton() {
+      var btnRef = document.createElement("button");
+      btnRef.innerText = "Log in";
+      btnRef.className = "dynamic-button";
+      btnRef.onclick = function () {
+        window.location.href = "Level_4.html";
+      };
+      document.getElementById("output").appendChild(btnRef);
+    }
+  </script>
+
+  <script src="JSONscript.js"></script>
+</body>
+</html>
